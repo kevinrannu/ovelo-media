@@ -1,0 +1,1222 @@
+[
+ {
+  "id": "d1-post1",
+  "date": "2026-12-07",
+  "time": "12:00",
+  "format": "post",
+  "caption": "We're taking on our first 3 clients.\n\n33% off the first 3 months, in exchange for an honest testimonial.\n\nDM us to take a spot, or start with a free audit: DM “AUDIT”.\n\n#contentagency #tallinn #smallbusiness",
+  "file": "media/launch/09-founding.jpg",
+  "status": "Planned"
+ },
+ {
+  "id": "d1-post2",
+  "date": "2026-12-07",
+  "time": "18:00",
+  "format": "post",
+  "caption": "Send us your Instagram. Get 3 fixes back within 48 hours.\n\nThe audit is free. You get three specific changes you can make yourself, whether or not you work with us.\n\nDM “AUDIT” to get yours.\n\n#instagramtips #socialmediaaudit #smallbusiness #tallinn",
+  "file": "media/launch/08-audit.jpg",
+  "status": "Planned"
+ },
+ {
+  "id": "d1-reel",
+  "date": "2026-12-07",
+  "time": "20:00",
+  "format": "reel",
+  "caption": "Hi, I'm Kevin, the person behind Ovelo. When you work with us, you talk directly to the person who plans and makes your content. No account managers, no handoffs.\n\n#contentcreator #videoediting #tallinn #smallbusiness",
+  "file": "media/launch/video-04-kevin.mp4",
+  "status": "Planned"
+ },
+ {
+  "id": "d1-story1",
+  "date": "2026-12-07",
+  "time": "09:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "Ovelo is open.",
+    "sub": "A small content studio in Tallinn. Posts, reels and websites for local businesses."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d1-story2",
+  "date": "2026-12-07",
+  "time": "11:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "kw_11.jpg",
+    "pos": "center 30%",
+    "h": "Hi, I'm Kevin.",
+    "sub": "I plan, make and post content for local businesses."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d1-story3",
+  "date": "2026-12-07",
+  "time": "13:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d1-post1",
+    "h": "Founding clients: 3 spots"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d1-story4",
+  "date": "2026-12-07",
+  "time": "15:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "When did your business last post?",
+    "sub": "If you have to scroll to find it, it's been too long."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d1-story5",
+  "date": "2026-12-07",
+  "time": "17:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "panel",
+    "photo": "k_4.5.jpg",
+    "pos": "center 40%",
+    "h": "Today: editing a reel for our own launch.",
+    "sub": "Every clip gets captions. Most people watch with the sound off."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d1-story6",
+  "date": "2026-12-07",
+  "time": "19:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d1-post2",
+    "h": "Free audit, 3 fixes in 48 hours"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d1-story7",
+  "date": "2026-12-07",
+  "time": "21:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Want 3 fixes for your Instagram?",
+    "sub": "Free, within 48 hours.",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-post1",
+  "date": "2026-12-08",
+  "time": "12:00",
+  "format": "post",
+  "caption": "One long video. Ten short clips.\n\nPodcasts, interviews, events and talks: we cut the best moments, add captions and post them as Reels, TikToks and Shorts.\n\n#shortformvideo #reels #contentrepurposing #videoediting",
+  "file": "media/launch/07-clips.jpg",
+  "status": "Planned"
+ },
+ {
+  "id": "d2-post2",
+  "date": "2026-12-08",
+  "time": "18:00",
+  "format": "post",
+  "caption": "3 quick wins for a café's Instagram:\n\n1. Show the people who work there. Faces make a place feel real.\n2. Post on the same days each week. People notice.\n3. Reply to every comment within a day.\n\nSave this for later.\n\n#cafemarketing #instagramtips #tallinncafe #smallbusiness",
+  "file": "media/launch/06-tips.jpg",
+  "status": "Planned"
+ },
+ {
+  "id": "d2-reel",
+  "date": "2026-12-08",
+  "time": "20:00",
+  "format": "reel",
+  "caption": "3 signs your Instagram is costing you customers:\n\n1. Your last post is older than a month.\n2. Your bio doesn't say where you are or how to book.\n3. People ask the same question in the comments and nobody answers.\n\nFix one this week. DM “AUDIT” and we'll tell you which one matters most for you.\n\n#instagramtips #smallbusiness #tallinn #socialmediamarketing",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "3 signs your Instagram is costing you customers"
+   },
+   {
+    "t": "overlay",
+    "photo": "c_13.jpg",
+    "pos": "center 40%",
+    "h": "1. Your last post is older than a month."
+   },
+   {
+    "t": "overlay",
+    "photo": "c_9.jpg",
+    "pos": "center 30%",
+    "h": "2. Your bio doesn't say where you are or how to book."
+   },
+   {
+    "t": "overlay",
+    "photo": "cx_8.5.jpg",
+    "pos": "center 30%",
+    "h": "3. Questions in the comments get no answer."
+   },
+   {
+    "t": "cta",
+    "bg": "sand",
+    "h": "Want to know which one to fix first?",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-story1",
+  "date": "2026-12-08",
+  "time": "09:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "Tip: post on the same two days every week.",
+    "sub": "People start expecting you. That's how habits form."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-story2",
+  "date": "2026-12-08",
+  "time": "11:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "panel",
+    "photo": "kw_5.jpg",
+    "pos": "center",
+    "h": "One 40-minute talk becomes ten 30-second clips.",
+    "sub": "That's how we cut long videos."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-story3",
+  "date": "2026-12-08",
+  "time": "13:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d2-post1",
+    "h": "New post"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-story4",
+  "date": "2026-12-08",
+  "time": "15:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "Myth: you need to post every day.",
+    "sub": "Fact: two good posts a week, every week, beats seven rushed ones."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-story5",
+  "date": "2026-12-08",
+  "time": "17:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "c_3.jpg",
+    "pos": "center 40%",
+    "h": "Your regulars want to see the people behind the counter."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-story6",
+  "date": "2026-12-08",
+  "time": "19:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d2-post2",
+    "h": "3 quick wins for cafés"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-story7",
+  "date": "2026-12-08",
+  "time": "21:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "cta",
+    "bg": "black",
+    "h": "Run a café in Tallinn?",
+    "sub": "Get 3 free fixes for your Instagram.",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-post1",
+  "date": "2026-12-09",
+  "time": "12:00",
+  "format": "post",
+  "caption": "Cafés. Salons. Clinics. Gyms. Shops.\n\nIf you have customers, you need content. Tell us what you do and we'll show you what to post.\n\n#smallbusiness #tallinn #localbusiness #socialmediamarketing",
+  "file": "media/launch/05-any-industry.jpg",
+  "status": "Planned"
+ },
+ {
+  "id": "d3-post2",
+  "date": "2026-12-09",
+  "time": "18:00",
+  "format": "post",
+  "caption": "How working with Ovelo looks:\n\n1. Brief: a 15-minute call about your business.\n2. Create: we plan and make the month's content.\n3. Approve: you check everything in your client portal.\n4. Post: we publish it and send you a short report.\n\nNo long contracts. Monthly, with a month's notice.\n\n#contentagency #socialmediamanagement #smallbusiness",
+  "file": "media/launch/04-process.jpg",
+  "status": "Planned"
+ },
+ {
+  "id": "d3-reel",
+  "date": "2026-12-09",
+  "time": "20:00",
+  "format": "reel",
+  "caption": "What a month with Ovelo looks like:\n\nWeek 1: a 15-minute call and a plan.\nWeek 2: we make the posts and reels.\nWeek 3: you approve them in your client portal.\nWeek 4: they go live, and you get a short report.\n\nYou run the business. We keep your profile alive.\n\n#contentagency #socialmediamanagement #smallbusiness #tallinn",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "What a month of content looks like"
+   },
+   {
+    "t": "overlay",
+    "photo": "k_10.8.jpg",
+    "pos": "center 30%",
+    "h": "Week 1: a 15-minute call and a plan."
+   },
+   {
+    "t": "overlay",
+    "photo": "kw_9.jpg",
+    "pos": "center 30%",
+    "h": "Week 2: we make the posts and reels."
+   },
+   {
+    "t": "overlay",
+    "photo": "k_6.5.jpg",
+    "pos": "center 40%",
+    "h": "Week 3: you approve them in your portal."
+   },
+   {
+    "t": "overlay",
+    "photo": "c_11.jpg",
+    "pos": "center 40%",
+    "h": "Week 4: they go live. You get a report."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-story1",
+  "date": "2026-12-09",
+  "time": "09:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "Tip: put your area in your bio.",
+    "sub": "“Kalamaja café” is easier to find than “café”."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-story2",
+  "date": "2026-12-09",
+  "time": "11:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "k_13.8.jpg",
+    "pos": "center 40%",
+    "h": "Plan first, film second.",
+    "sub": "Ten minutes of planning saves an hour of editing."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-story3",
+  "date": "2026-12-09",
+  "time": "13:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d3-post1",
+    "h": "New post"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-story4",
+  "date": "2026-12-09",
+  "time": "15:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Which do your customers notice first?",
+    "sub": "Your photos, your reviews or your opening hours? (Spoiler: hours. Keep them right.)"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-story5",
+  "date": "2026-12-09",
+  "time": "17:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "panel",
+    "photo": "c_5.jpg",
+    "pos": "center 50%",
+    "h": "Close-ups sell.",
+    "sub": "A croissant up close beats a wide shot of the whole room."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-story6",
+  "date": "2026-12-09",
+  "time": "19:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d3-post2",
+    "h": "How a month works"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-story7",
+  "date": "2026-12-09",
+  "time": "21:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "cta",
+    "bg": "sand",
+    "h": "3 of our first client spots are open.",
+    "sub": "33% off the first 3 months.",
+    "button": "DM “FOUNDING”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-post1",
+  "date": "2026-12-10",
+  "time": "12:00",
+  "format": "post",
+  "caption": "Posting every week is what keeps people remembering you. We plan the month, make the content and post it, so you don't have to think about it.\n\nYou approve everything before it goes live.\n\n#socialmediamarketing #contentplan #smallbusiness #tallinn",
+  "file": "media/launch/03-every-week.jpg",
+  "status": "Planned"
+ },
+ {
+  "id": "d4-post2",
+  "date": "2026-12-10",
+  "time": "18:00",
+  "format": "post",
+  "caption": "Three things, done properly:\n\nSocial posts: a month of posts, designed, captioned and scheduled.\nShort-form video: Reels and TikToks from your footage, with captions.\nWebsites: clear sites people can book from, plus your Google profile.\n\nWhich one does your business need most right now?\n\n#contentagency #socialmediamarketing #smallbusiness #tallinn",
+  "file": "media/launch/02-services.jpg",
+  "status": "Planned"
+ },
+ {
+  "id": "d4-reel",
+  "date": "2026-12-10",
+  "time": "20:00",
+  "format": "reel",
+  "caption": "Before you post, check 3 things:\n\n1. Can someone tell what you sell in one second?\n2. Is the first line of the caption worth reading?\n3. Does the post tell people what to do next?\n\nSave this and run through it next time.\n\n#instagramtips #contentcreation #smallbusiness",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "Before you post, check these 3 things"
+   },
+   {
+    "t": "overlay",
+    "photo": "cx_5.5.jpg",
+    "pos": "center 50%",
+    "h": "1. Can someone tell what you sell in one second?"
+   },
+   {
+    "t": "overlay",
+    "photo": "kw_3.jpg",
+    "pos": "center 40%",
+    "h": "2. Is the first line of the caption worth reading?"
+   },
+   {
+    "t": "overlay",
+    "photo": "c_7.jpg",
+    "pos": "center 50%",
+    "h": "3. Does it tell people what to do next?"
+   },
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Save this for your next post."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-story1",
+  "date": "2026-12-10",
+  "time": "09:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "Tip: answer every comment within a day.",
+    "sub": "It tells Instagram, and your customers, that someone's home."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-story2",
+  "date": "2026-12-10",
+  "time": "11:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "kw_13.jpg",
+    "pos": "center 40%",
+    "h": "Finished a reel. Small win."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-story3",
+  "date": "2026-12-10",
+  "time": "13:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d4-post1",
+    "h": "New post"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-story4",
+  "date": "2026-12-10",
+  "time": "15:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "Myth: Reels only work for young brands.",
+    "sub": "Fact: a 15-second clip of your best dish or your calm treatment room works for anyone."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-story5",
+  "date": "2026-12-10",
+  "time": "17:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "Content idea for salons:",
+    "sub": "Film the last 10 seconds of every haircut. That's a week of reels."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-story6",
+  "date": "2026-12-10",
+  "time": "19:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d4-post2",
+    "h": "What we make"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-story7",
+  "date": "2026-12-10",
+  "time": "21:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "cta",
+    "photo": "k_9.5.jpg",
+    "pos": "center 30%",
+    "h": "Not sure what to post?",
+    "sub": "Send us your profile. We'll send 3 fixes.",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-post1",
+  "date": "2026-12-11",
+  "time": "12:00",
+  "format": "post",
+  "caption": "We make your posts, reels and website. You run the business.\n\nOvelo is a small content studio in Tallinn, run by me, Kevin. I plan, make and publish social media content for local businesses: cafés, salons, clinics, gyms and shops.\n\nWant to know what your profile could do better? DM “AUDIT” for a free audit with 3 clear fixes.\n\n#contentagency #tallinn #smallbusiness #socialmediamarketing #ovelo",
+  "file": "media/launch/01-intro.jpg",
+  "status": "Planned"
+ },
+ {
+  "id": "d5-post2",
+  "date": "2026-12-11",
+  "time": "18:00",
+  "format": "carousel",
+  "caption": "5 post ideas for a salon this week:\n\n1. The before and after (with the client's OK).\n2. The product you actually use, and why.\n3. A 10-second tip clients can do at home.\n4. Meet the team: one person, one fun fact.\n5. Your next free slots.\n\nSave it for Monday.\n\n#salonmarketing #hairsalon #beautysalon #tallinn #instagramtips",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "5 post ideas for a salon this week",
+    "sub": "Swipe →"
+   },
+   {
+    "t": "overlay",
+    "photo": "c_11.jpg",
+    "pos": "center 40%",
+    "h": "1. The before and after",
+    "sub": "Ask the client first. Most say yes."
+   },
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "2. The product you really use, and why"
+   },
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "3. A 10-second tip clients can do at home"
+   },
+   {
+    "t": "overlay",
+    "photo": "c_9.jpg",
+    "pos": "center 30%",
+    "h": "4. Meet the team",
+    "sub": "One person, one fun fact."
+   },
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "5. Your next free slots",
+    "sub": "The simplest post that fills your calendar."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-reel",
+  "date": "2026-12-11",
+  "time": "20:00",
+  "format": "reel",
+  "caption": "How the free audit works:\n\n1. DM us “AUDIT” with your Instagram or website.\n2. We look at it like a customer would.\n3. Within 48 hours you get 3 specific fixes you can make yourself.\n\nFree, and no strings attached.\n\n#socialmediaaudit #instagramtips #smallbusiness #tallinn",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "How our free audit works"
+   },
+   {
+    "t": "overlay",
+    "photo": "k_2.5.jpg",
+    "pos": "center 40%",
+    "h": "1. DM us “AUDIT” with your profile."
+   },
+   {
+    "t": "overlay",
+    "photo": "kw_5.jpg",
+    "pos": "center 40%",
+    "h": "2. We look at it like a customer would."
+   },
+   {
+    "t": "overlay",
+    "photo": "k_10.8.jpg",
+    "pos": "center 30%",
+    "h": "3. Within 48 hours: 3 fixes you can make yourself."
+   },
+   {
+    "t": "cta",
+    "bg": "black",
+    "h": "Free. No strings.",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-story1",
+  "date": "2026-12-11",
+  "time": "09:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Friday tip: post your weekend opening hours today.",
+    "sub": "Saturday morning is too late."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-story2",
+  "date": "2026-12-11",
+  "time": "11:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "k_1.jpg",
+    "pos": "center 40%",
+    "h": "Week one done. Thanks for watching."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-story3",
+  "date": "2026-12-11",
+  "time": "13:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d5-post1",
+    "h": "Who we are"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-story4",
+  "date": "2026-12-11",
+  "time": "15:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "Question: what stops you from posting more?",
+    "sub": "Time, ideas or photos? Reply and tell us. We read everything."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-story5",
+  "date": "2026-12-11",
+  "time": "17:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "panel",
+    "photo": "cx_4.jpg",
+    "pos": "center 50%",
+    "h": "Weekend content idea:",
+    "sub": "A behind-the-counter shot of the first coffee of the day."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-story6",
+  "date": "2026-12-11",
+  "time": "19:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d5-post2",
+    "h": "Salon owners, save this"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-story7",
+  "date": "2026-12-11",
+  "time": "21:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "cta",
+    "bg": "sand",
+    "h": "Have a good weekend.",
+    "sub": "Want 3 fixes for your profile on Monday?",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-post1",
+  "date": "2026-12-12",
+  "time": "12:00",
+  "format": "post",
+  "caption": "Your customers already check Instagram before they visit.\n\nOpening hours, photos of the place, what it's like inside. If your profile is empty or old, they go somewhere that looks open.\n\nKeep it simple: two posts a week, every week.\n\n#smallbusiness #localbusiness #tallinn #instagrammarketing",
+  "slides": [
+   {
+    "t": "panel",
+    "photo": "c_13.jpg",
+    "pos": "center 45%",
+    "h": "Your customers check Instagram before they visit.",
+    "sub": "Make sure they find a place that looks open."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-post2",
+  "date": "2026-12-12",
+  "time": "18:00",
+  "format": "carousel",
+  "caption": "4 things every local business bio needs:\n\n1. What you do, in plain words.\n2. Where you are.\n3. When you're open, or how to book.\n4. One link that works.\n\nCheck yours now. It takes two minutes to fix.\n\n#instagrambio #instagramtips #smallbusiness #tallinn",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "Does your bio pass this check?",
+    "sub": "4 things every local business bio needs →"
+   },
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "1. What you do, in plain words",
+    "sub": "“Specialty coffee and pastries” beats “Living our best life ☕”."
+   },
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "2. Where you are",
+    "sub": "Area or street. People search by neighbourhood."
+   },
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "3. When you're open, or how to book",
+    "sub": "Don't make people DM you to find out."
+   },
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "4. One link that works",
+    "sub": "Booking, menu or website. Test it today."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-reel",
+  "date": "2026-12-12",
+  "time": "20:00",
+  "format": "reel",
+  "caption": "Content ideas for a slow Tuesday at a café:\n\nFilm the first pour of the day. Show tomorrow's bake. Ask a regular what they always order. Show the playlist.\n\nFour clips, ten minutes, a week of stories.\n\n#cafemarketing #reelsideas #tallinncafe #contentideas",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "Café content for a slow Tuesday"
+   },
+   {
+    "t": "overlay",
+    "photo": "cx_7.jpg",
+    "pos": "center 50%",
+    "h": "Film the first pour of the day."
+   },
+   {
+    "t": "overlay",
+    "photo": "c_5.jpg",
+    "pos": "center 50%",
+    "h": "Show tomorrow's bake."
+   },
+   {
+    "t": "overlay",
+    "photo": "c_9.jpg",
+    "pos": "center 30%",
+    "h": "Ask a regular what they always order."
+   },
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Ten minutes. A week of stories."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-story1",
+  "date": "2026-12-12",
+  "time": "09:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "Saturday tip: reshare your customers' stories.",
+    "sub": "It's free content, and it shows real people like you."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-story2",
+  "date": "2026-12-12",
+  "time": "11:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "kw_9.jpg",
+    "pos": "center 30%",
+    "h": "Saturday = planning next week's posts."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-story3",
+  "date": "2026-12-12",
+  "time": "13:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d6-post1",
+    "h": "New post"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-story4",
+  "date": "2026-12-12",
+  "time": "15:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "Myth: hashtags are dead.",
+    "sub": "Fact: 3–5 specific ones (#tallinncafe, not #food) still help people find you."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-story5",
+  "date": "2026-12-12",
+  "time": "17:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "panel",
+    "photo": "c_7.jpg",
+    "pos": "center 50%",
+    "h": "Light tip:",
+    "sub": "Shoot food next to a window, never under a ceiling lamp."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-story6",
+  "date": "2026-12-12",
+  "time": "19:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d6-post2",
+    "h": "Check your bio"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-story7",
+  "date": "2026-12-12",
+  "time": "21:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "cta",
+    "photo": "c_3.jpg",
+    "pos": "center 40%",
+    "h": "Want a second pair of eyes on your profile?",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-post1",
+  "date": "2026-12-13",
+  "time": "12:00",
+  "format": "post",
+  "caption": "A good post every week beats a perfect post every month.\n\nMost local businesses stop posting because each post feels like a project. Make it a routine instead: same days, simple formats, done.\n\n#contentstrategy #smallbusiness #consistency #instagramtips",
+  "slides": [
+   {
+    "t": "quote",
+    "bg": "black",
+    "q": "A good post every week beats a perfect post every month.",
+    "by": "Kevin, Ovelo"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-post2",
+  "date": "2026-12-13",
+  "time": "18:00",
+  "format": "carousel",
+  "caption": "What to film in 10 minutes at your business:\n\n1. Your hands doing the thing you're best at.\n2. The door opening in the morning.\n3. One customer question, answered.\n4. The detail people miss.\n5. You saying hi.\n\nFive clips. Enough for a week. Save this.\n\n#reelsideas #contentcreation #smallbusiness #tallinn",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "kw_5.jpg",
+    "pos": "center 40%",
+    "h": "What to film in 10 minutes at your business",
+    "sub": "Swipe →"
+   },
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "1. Your hands doing what you do best"
+   },
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "2. The door opening in the morning"
+   },
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "3. One customer question, answered"
+   },
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "4. The detail people miss"
+   },
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "5. You, saying hi",
+    "sub": "People buy from people."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-reel",
+  "date": "2026-12-13",
+  "time": "20:00",
+  "format": "reel",
+  "caption": "Week one of Ovelo, done.\n\nNew posts every day, a free audit for anyone who asks, and three founding client spots still open.\n\nNext week: more ideas you can steal for your own business.\n\n#behindthescenes #smallbusiness #tallinn #contentagency",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "Week one of Ovelo"
+   },
+   {
+    "t": "overlay",
+    "photo": "k_4.5.jpg",
+    "pos": "center 40%",
+    "h": "New posts every day."
+   },
+   {
+    "t": "overlay",
+    "photo": "k_2.5.jpg",
+    "pos": "center 40%",
+    "h": "Free audits for anyone who asks."
+   },
+   {
+    "t": "overlay",
+    "photo": "kw_11.jpg",
+    "pos": "center 30%",
+    "h": "3 founding client spots still open."
+   },
+   {
+    "t": "cta",
+    "bg": "black",
+    "h": "Next week: more ideas you can steal.",
+    "button": "Follow @ovelo.agency"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-story1",
+  "date": "2026-12-13",
+  "time": "09:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "Sunday tip: plan the week's posts tonight.",
+    "sub": "Two posts, two days, written down. Done."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-story2",
+  "date": "2026-12-13",
+  "time": "11:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "k_13.8.jpg",
+    "pos": "center 40%",
+    "h": "Sunday reset."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-story3",
+  "date": "2026-12-13",
+  "time": "13:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d7-post1",
+    "h": "New post"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-story4",
+  "date": "2026-12-13",
+  "time": "15:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "This or that: photos or videos?",
+    "sub": "Videos reach new people. Photos keep regulars informed. You need both."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-story5",
+  "date": "2026-12-13",
+  "time": "17:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "Clinic idea:",
+    "sub": "Show the calm waiting room. Nerves drop before people even arrive."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-story6",
+  "date": "2026-12-13",
+  "time": "19:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d7-post2",
+    "h": "10 minutes of filming = a week of content"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-story7",
+  "date": "2026-12-13",
+  "time": "21:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "cta",
+    "bg": "sand",
+    "h": "New week tomorrow.",
+    "sub": "Start it with 3 fixes for your Instagram.",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ }
+]
