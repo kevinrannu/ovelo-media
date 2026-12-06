@@ -8,4 +8,4 @@ Public image and video files for Ovelo Agency's Instagram (@ovelo.agency). Insta
 - `library/photos/` – photos the templates can use
 - `tools/render.py` – renders a plan into images and reels; `tools/preview.py` – builds the contact sheets
 
-Public link to a file: `https://raw.githubusercontent.com/kevinrannu/ovelo-media/main/<path>`
+Public link to a file (GitHub Pages, correct file types for Instagram): `https://kevinrannu.github.io/ovelo-media/<path>`
