@@ -4,7 +4,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 plan = Path(sys.argv[1]).resolve(); out = plan.parent
-items = json.loads(plan.read_text())
+items = json.loads(plan.read_text(encoding="utf-8"))
 try:
     font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 22)
 except Exception:

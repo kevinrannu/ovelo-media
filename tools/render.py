@@ -38,9 +38,9 @@ BG = {"white": ("#ffffff", "#000000", "#5f5f5f"), "black": ("#0c0c0c", "#ffffff"
       "sky": ("#dde8f2", "#111c26", "#52606d")}
 
 CSS = f"""
-@font-face {{ font-family: 'Familjen'; src: url('file://{FONTS}/familjen-grotesk-latin-wght-normal.woff2') format('woff2'); font-weight: 400 700; }}
-@font-face {{ font-family: 'Familjen'; src: url('file://{FONTS}/familjen-grotesk-latin-ext-wght-normal.woff2') format('woff2'); font-weight: 400 700; unicode-range: U+0100-02BA; }}
-@font-face {{ font-family: 'InterV'; src: url('file://{FONTS}/inter-latin-wght-normal.woff2') format('woff2'); font-weight: 100 900; }}
+@font-face {{ font-family: 'Familjen'; src: url('{FONTS.as_uri()}/familjen-grotesk-latin-wght-normal.woff2') format('woff2'); font-weight: 400 700; }}
+@font-face {{ font-family: 'Familjen'; src: url('{FONTS.as_uri()}/familjen-grotesk-latin-ext-wght-normal.woff2') format('woff2'); font-weight: 400 700; unicode-range: U+0100-02BA; }}
+@font-face {{ font-family: 'InterV'; src: url('{FONTS.as_uri()}/inter-latin-wght-normal.woff2') format('woff2'); font-weight: 100 900; }}
 * {{ margin: 0; padding: 0; box-sizing: border-box; }}
 body {{ overflow: hidden; font-family: 'Familjen', sans-serif; }}
 .c {{ position: relative; overflow: hidden; }}
@@ -70,7 +70,7 @@ def photo(name, pos="center"):
     path = PHOTOS / name
     if not path.exists():
         raise SystemExit(f"missing photo {name}")
-    return f'<div class="photo" style="background-image:url(\'file://{path}\'); background-position:{pos};"></div>'
+    return f'<div class="photo" style="background-image:url(\'{path.resolve().as_uri()}\'); background-position:{pos};"></div>'
 
 def t(s):
     return escape(s or "").replace("\n", "<br>")
@@ -111,7 +111,7 @@ def slide_html(s, story, items_by_id, outdir):
         extra = ""
         if s.get("photo"):
             photo_h = 520 if story else 380
-            extra = f'<div style="position:absolute; left:0; right:0; bottom:0; height:{photo_h}px; background:url(\'file://{PHOTOS / s["photo"]}\') {s.get("pos", "center")}/cover"></div>'
+            extra = f'<div style="position:absolute; left:0; right:0; bottom:0; height:{photo_h}px; background:url(\'{(PHOTOS / s["photo"]).resolve().as_uri()}\') {s.get("pos", "center")}/cover"></div>'
         rows = "".join(
             f'<li><span class="n">{i + 1}</span><div><b>{t(r[0])}</b>' + (f'<span>{t(r[1])}</span>' if len(r) > 1 and r[1] else "") + '</div></li>'
             for i, r in enumerate(s["items"]))
@@ -132,7 +132,7 @@ def slide_html(s, story, items_by_id, outdir):
             img = outdir / img
         body = (f'<div style="position:absolute; inset:0; background:{bg}; color:{fg}"></div>'
                 f'<div style="position:absolute; left:72px; right:72px; top:{top}px; color:{fg}"><h1 style="font-size:64px">{t(s.get("h") or "New post")}</h1></div>'
-                f'<img src="file://{img}" style="position:absolute; left:120px; top:{top + 170}px; width:840px; height:1050px; object-fit:cover; border-radius:18px; box-shadow:0 30px 80px rgba(0,0,0,.18)">'
+                f'<img src="{img.resolve().as_uri()}" style="position:absolute; left:120px; top:{top + 170}px; width:840px; height:1050px; object-fit:cover; border-radius:18px; box-shadow:0 30px 80px rgba(0,0,0,.18)">'
                 + mark(fg, story))
     elif tp == "cta":
         has_photo = bool(s.get("photo"))
@@ -167,7 +167,7 @@ def make_reel(frames, out):
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k",
            "-movflags", "+faststart", str(tmp)]
     subprocess.run(cmd, check=True)
-    tmp.rename(out)
+    tmp.replace(out)
 
 async def main():
     args = sys.argv[1:]
@@ -175,7 +175,7 @@ async def main():
     force = "--force" in args
     only = args[args.index("--only") + 1] if "--only" in args else None
     outdir = plan_path.parent
-    items = json.loads(plan_path.read_text())
+    items = json.loads(plan_path.read_text(encoding="utf-8"))
     by_id = {i["id"]: i for i in items}
     from playwright.async_api import async_playwright
     async with async_playwright() as p:
@@ -207,9 +207,9 @@ async def main():
                 target.parent.mkdir(parents=True, exist_ok=True)
                 src = outdir / "html" / (target.stem + ".html")
                 src.parent.mkdir(exist_ok=True)
-                src.write_text(html)
+                src.write_text(html, encoding="utf-8")
                 await page.set_viewport_size({"width": W, "height": H})
-                await page.goto(f"file://{src}")
+                await page.goto(src.resolve().as_uri())
                 await page.evaluate("document.fonts.ready")
                 await page.wait_for_timeout(150)
                 await page.screenshot(path=str(target), type="jpeg", quality=90)
