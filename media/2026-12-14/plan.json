@@ -1,0 +1,1574 @@
+[
+ {
+  "id": "d1-story1",
+  "date": "2026-12-14",
+  "time": "09:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "Which day is slowest for your business?",
+    "sub": "Reply with one word. We'll send back one post idea for that day."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d1-story2",
+  "date": "2026-12-14",
+  "time": "11:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "k_10.8.jpg",
+    "pos": "center 30%",
+    "h": "Monday: planning the week's posts.",
+    "sub": "Everything gets checked before it goes out. Even ours."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d1-post1",
+  "date": "2026-12-14",
+  "time": "12:00",
+  "format": "carousel",
+  "caption": "Founding clients: here's exactly what you get, and what we ask in return.\n\nWe plan and make a month of posts and reels for your business. You approve everything in your client portal, we post it and send a short report.\n\nFor our first 3 clients: 33% off the first 3 months. In return, an honest testimonial in your own words.\n\nDM “FOUNDING” to take a spot.\n\n#contentagency #tallinn #smallbusiness #socialmediamanagement #foundingclients",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "Founding clients: what you get, and what we ask",
+    "sub": "3 spots. 33% off your first 3 months."
+   },
+   {
+    "t": "list",
+    "bg": "white",
+    "h": "What you get",
+    "items": [
+     [
+      "A month of content, planned for you",
+      "Posts and reels made about your business"
+     ],
+     [
+      "You approve everything first",
+      "In your own client portal"
+     ],
+     [
+      "We post it for you",
+      "And send you a short report"
+     ]
+    ]
+   },
+   {
+    "t": "list",
+    "bg": "sage",
+    "h": "What we ask",
+    "items": [
+     [
+      "An honest testimonial",
+      "After 3 months, in your own words"
+     ],
+     [
+      "A 15-minute call to start",
+      "So we understand your business"
+     ]
+    ]
+   },
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "33% off the first 3 months.",
+    "sub": "Monthly after that, with a month's notice. No long contract."
+   },
+   {
+    "t": "cta",
+    "bg": "sand",
+    "h": "Want one of the 3 spots?",
+    "sub": "Send one word and we'll set up a call.",
+    "button": "DM “FOUNDING”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d1-story3",
+  "date": "2026-12-14",
+  "time": "13:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d1-post1",
+    "h": "Founding clients: what you get"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d1-reel1",
+  "date": "2026-12-14",
+  "time": "15:00",
+  "format": "reel",
+  "caption": "Salon owners: the one thing I'd fix first on your Instagram.\n\nCan a new client book you in two taps? Add a Book button to your profile that goes straight to your booking page, then say it in your bio.\n\nOpen your own profile and try it now.\n\nDM “AUDIT” and I'll check the rest.\n\n#salonmarketing #hairsalon #tallinnsalon #instagramtips #salonowner",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "kw_11.jpg",
+    "pos": "center 30%",
+    "h": "Salon owners: the one thing I'd fix first."
+   },
+   {
+    "t": "overlay",
+    "photo": "samples/salon/salon-1.jpg",
+    "pos": "center 40%",
+    "h": "Make booking two taps away."
+   },
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "Add a Book button to your profile.",
+    "sub": "Instagram lets business profiles link a button straight to your booking page."
+   },
+   {
+    "t": "panel",
+    "photo": "samples/salon/salon-5.jpg",
+    "pos": "center",
+    "h": "Then say it in your bio.",
+    "sub": "“New clients: tap Book.” Simple beats clever."
+   },
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Want me to check yours?",
+    "sub": "Free audit, 3 fixes in 48 hours.",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d1-story4",
+  "date": "2026-12-14",
+  "time": "17:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Myth: you need a professional camera.",
+    "sub": "Fact: your phone is enough. Good light matters more."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d1-post2",
+  "date": "2026-12-14",
+  "time": "18:00",
+  "format": "post",
+  "caption": "Restaurants open on 31 December: post it now.\n\nPeople are already planning the night. If your menu, times and booking link aren't on your profile, they book somewhere that has them.\n\nOne post with the menu. One story a day with how to book.\n\nSave this for your December plan.\n\n#restaurantmarketing #newyearseve #tallinnrestaurants #instagramtips",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Open on 31 December? Post the menu and how to book now.",
+    "sub": "People are planning New Year's Eve this week, not on the day."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d1-story5",
+  "date": "2026-12-14",
+  "time": "19:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d1-post2",
+    "h": "Open on 31 December?"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d1-reel2",
+  "date": "2026-12-14",
+  "time": "20:00",
+  "format": "reel",
+  "caption": "We made a mistake last week, and it's a useful one.\n\nOn Tuesday, our posts and reel all went out within five minutes. None reached more than 20 people. Our founding post, posted alone at midday the day before, reached 222.\n\nSpread your posts out. Give each one its own time.\n\nDM “AUDIT” if you want us to look at your posting times.\n\n#behindthescenes #instagramtips #smallbusiness #tallinn",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "We made a mistake last week."
+   },
+   {
+    "t": "overlay",
+    "photo": "k_13.8.jpg",
+    "pos": "center 40%",
+    "h": "On Tuesday, all our posts went out within five minutes."
+   },
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "None of them reached more than 20 people.",
+    "sub": "Our founding post, alone at midday the day before, reached 222."
+   },
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "Lesson: give every post its own time.",
+    "sub": "Space them out. Let each one have a moment."
+   },
+   {
+    "t": "cta",
+    "bg": "sand",
+    "h": "Want us to look at your posting times?",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d1-story6",
+  "date": "2026-12-14",
+  "time": "21:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Want 3 fixes for your Instagram?",
+    "sub": "Free, within 48 hours.",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-story1",
+  "date": "2026-12-15",
+  "time": "09:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "Tip: post your last order date on its own.",
+    "sub": "Don't hide it inside your holiday hours."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-story2",
+  "date": "2026-12-15",
+  "time": "11:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "panel",
+    "photo": "k_4.5.jpg",
+    "pos": "center 40%",
+    "h": "Today: rewriting a café bio for a post.",
+    "sub": "Small words, big difference."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-post1",
+  "date": "2026-12-15",
+  "time": "12:00",
+  "format": "post",
+  "caption": "Dentists and clinics: post your first free January slots now.\n\nJanuary is when people plan. The check-up they put off all autumn goes on the list.\n\nShow the dates you have open, and how to book them, before they choose someone else.\n\nSave this for your January plan.\n\n#dentalmarketing #dentalclinic #tallinn #clinicmarketing",
+  "slides": [
+   {
+    "t": "panel",
+    "photo": "samples/dental/dental-3.jpg",
+    "pos": "center",
+    "h": "Dentists: post your first free January slots now.",
+    "sub": "January is when people book the check-up they put off."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-story3",
+  "date": "2026-12-15",
+  "time": "13:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d2-post1",
+    "h": "January check-ups"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-reel1",
+  "date": "2026-12-15",
+  "time": "15:00",
+  "format": "reel",
+  "caption": "Gyms: January brings people who've never been to a gym.\n\nShow them their first visit, step by step: the door, the changing room, the first hello from a trainer.\n\nIt's easier to walk in when you've already seen inside.\n\nDM “AUDIT” and we'll tell you what to post first.\n\n#gymmarketing #fitnessbusiness #tallinngym #newyear #reelsideas",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "samples/gym/gym-1.jpg",
+    "pos": "center",
+    "h": "Gyms: January brings people who've never been to a gym."
+   },
+   {
+    "t": "overlay",
+    "photo": "samples/gym/gym-2.jpg",
+    "pos": "center",
+    "h": "Show them their first visit."
+   },
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "The door. The changing room. The first hello.",
+    "sub": "Film it as a beginner would see it."
+   },
+   {
+    "t": "overlay",
+    "photo": "samples/gym/gym-4.jpg",
+    "pos": "center",
+    "h": "It's easier to walk in when you've already seen inside."
+   },
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Want a January post plan?",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-story4",
+  "date": "2026-12-15",
+  "time": "17:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Are you open between Christmas and New Year?",
+    "sub": "Reply: yes, short hours, or closed."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-post2",
+  "date": "2026-12-15",
+  "time": "18:00",
+  "format": "carousel",
+  "caption": "Before and after: the same café bio, rewritten in two minutes.\n\nBefore: “Coffee, cakes and good vibes. Welcome!”\nAfter: what you sell, where you are, when you're open and what to do next.\n\nThis is an example we made up, not a client. Try the same four checks on your own bio.\n\nDM “AUDIT” and we'll send 3 fixes for yours.\n\n#cafemarketing #instagrambio #tallinncafe #instagramtips",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "c_1.jpg",
+    "pos": "center 40%",
+    "h": "Before and after: a café bio, rewritten in two minutes.",
+    "sub": "A made-up example to show the idea."
+   },
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "“Coffee, cakes and good vibes. Welcome!”",
+    "sub": "Before: nothing about what, where or when."
+   },
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "“Specialty coffee and fresh buns in Kalamaja. Open daily 8–18. Tap Book.”",
+    "sub": "After: what, where, when, and what to do next."
+   },
+   {
+    "t": "list",
+    "bg": "sand",
+    "h": "What changed",
+    "items": [
+     [
+      "What you sell, plainly"
+     ],
+     [
+      "Where you are"
+     ],
+     [
+      "When you're open"
+     ],
+     [
+      "What to do next"
+     ]
+    ]
+   },
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Want us to look at yours?",
+    "sub": "Free audit, 3 fixes in 48 hours.",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-story5",
+  "date": "2026-12-15",
+  "time": "19:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d2-post2",
+    "h": "Before and after: a café bio"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-reel2",
+  "date": "2026-12-15",
+  "time": "20:00",
+  "format": "reel",
+  "caption": "Shops: one video to film this week.\n\nYour team wrapping one gift. 15 seconds, no talking needed. Paper, ribbon, finished box, close-ups of hands.\n\nIt shows what you sell and that you'll make it special.\n\nSave this and film it tomorrow.\n\n#shopmarketing #retailmarketing #christmasshopping #reelsideas #tallinn",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Shops: one video to film this week."
+   },
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "Film your team wrapping one gift."
+   },
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "15 seconds. No talking needed."
+   },
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "Paper, ribbon, finished box.",
+    "sub": "Close-ups of hands work best."
+   },
+   {
+    "t": "cta",
+    "bg": "sage",
+    "h": "Need more December ideas?",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d2-story6",
+  "date": "2026-12-15",
+  "time": "21:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Is your bio doing its job?",
+    "sub": "Free audit, 3 fixes in 48 hours.",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-story1",
+  "date": "2026-12-16",
+  "time": "09:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "Tip: save quick replies for December questions.",
+    "sub": "Opening hours, gift cards, last booking date. Answer in one tap."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-story2",
+  "date": "2026-12-16",
+  "time": "11:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "panel",
+    "photo": "k_9.5.jpg",
+    "pos": "center 30%",
+    "h": "Wednesday: writing next week's tips.",
+    "sub": "Christmas week. Short and useful."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-post1",
+  "date": "2026-12-16",
+  "time": "12:00",
+  "format": "post",
+  "caption": "Cafés: school's out from 21 December.\n\nThe winter break runs until 3 January, so your daytime guests change. Parents with kids are looking for somewhere warm to sit.\n\nPost one photo of what they can order together, and when you're open.\n\nSave this for next week.\n\n#cafemarketing #tallinncafe #wintermenu #instagramtips",
+  "slides": [
+   {
+    "t": "panel",
+    "photo": "c_9.jpg",
+    "pos": "center 35%",
+    "h": "Cafés: school's out from 21 December.",
+    "sub": "Show what parents and kids can order together."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-story3",
+  "date": "2026-12-16",
+  "time": "13:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d3-post1",
+    "h": "School's out from 21 December"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-reel1",
+  "date": "2026-12-16",
+  "time": "15:00",
+  "format": "reel",
+  "caption": "Cafés and bakeries: KukliFest starts 11 January.\n\nIt runs until 11 February, with cafés across Estonia serving their own Shrove buns. The list of venues comes out in early January.\n\nStart showing your bun now: made, filled, served.\n\nDM “AUDIT” for a free audit with 3 fixes.\n\n#kuklifest #tallinncafe #cafemarketing #bakery #vastlakukkel",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "cx_5.5.jpg",
+    "pos": "center 60%",
+    "h": "Cafés: KukliFest starts 11 January."
+   },
+   {
+    "t": "overlay",
+    "photo": "c_7.jpg",
+    "pos": "center 60%",
+    "h": "Start showing your bun now."
+   },
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "Before every other café does.",
+    "sub": "Film it being made, filled and served."
+   },
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "The list of venues comes out in early January.",
+    "sub": "Be the café people already know about."
+   },
+   {
+    "t": "cta",
+    "bg": "sage",
+    "h": "Want a January plan for your café?",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-story4",
+  "date": "2026-12-16",
+  "time": "17:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "What do customers ask you most in December?",
+    "sub": "Reply and we'll turn it into a post idea for you."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-post2",
+  "date": "2026-12-16",
+  "time": "18:00",
+  "format": "post",
+  "caption": "Myth: post more and you'll reach more people.\n\nInstagram's head, Adam Mosseri, has said feeds are already crowded with posts from businesses. More of the same doesn't stand out.\n\nOne useful post beats three forgettable ones.\n\nSave this for the next time you feel behind.\n\n#mythvsfact #instagramtips #smallbusiness #contentstrategy",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Myth: post more, reach more.",
+    "sub": "Fact: Instagram's head, Adam Mosseri, says feeds are already crowded with business posts. One useful post beats three forgettable ones."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-story5",
+  "date": "2026-12-16",
+  "time": "19:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d3-post2",
+    "h": "Myth vs fact"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-reel2",
+  "date": "2026-12-16",
+  "time": "20:00",
+  "format": "reel",
+  "caption": "What I look at first when I check a profile:\n\n1. Your profile photo. Can you read it at the size of a coin?\n2. The first line of your bio. Does it say what you do and where?\n3. Your last nine posts. Would a stranger know you're open?\n\nDM “AUDIT” and I'll check yours.\n\n#instagramaudit #instagramtips #smallbusiness #tallinn",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "kw_9.jpg",
+    "pos": "center 30%",
+    "h": "What I look at first when I check a profile."
+   },
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "1. Your profile photo",
+    "sub": "Can you read it at the size of a coin?"
+   },
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "2. The first line of your bio",
+    "sub": "Does it say what you do and where?"
+   },
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "3. Your last nine posts",
+    "sub": "Would a stranger know you're open?"
+   },
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Want me to check yours?",
+    "sub": "Free, 3 fixes in 48 hours.",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d3-story6",
+  "date": "2026-12-16",
+  "time": "21:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Is your profile ready for the holidays?",
+    "sub": "Hours, bio, link. We'll check them for free.",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-story1",
+  "date": "2026-12-17",
+  "time": "09:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "Tip: pin your most useful post to the top.",
+    "sub": "Hours, prices or how to book. The first thing new visitors see."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-story2",
+  "date": "2026-12-17",
+  "time": "11:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "panel",
+    "photo": "k_6.5.jpg",
+    "pos": "center 40%",
+    "h": "Editing today: a reel for salons.",
+    "sub": "Every frame gets checked on a phone screen first."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-post1",
+  "date": "2026-12-17",
+  "time": "12:00",
+  "format": "carousel",
+  "caption": "Gyms: get your profile ready before January.\n\nA beginner looks for three things: the room, the timetable and how to book a first session.\n\nIf any of them takes more than one tap to find, fix it this week.\n\nDM “AUDIT” and we'll check yours for free.\n\n#gymmarketing #fitnessbusiness #tallinngym #instagramtips",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "samples/gym/gym-1.jpg",
+    "pos": "center",
+    "h": "Gyms: get your profile ready for January.",
+    "sub": "3 things a beginner looks for."
+   },
+   {
+    "t": "overlay",
+    "photo": "samples/gym/gym-3.jpg",
+    "pos": "center",
+    "h": "The room.",
+    "sub": "Show the space as it really looks."
+   },
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "The timetable.",
+    "sub": "Pin it, or put it in a highlight. Update it when it changes."
+   },
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "How to book a first session.",
+    "sub": "One link, one sentence. No hunting."
+   },
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Want us to check your profile?",
+    "sub": "Free, 3 fixes in 48 hours.",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-story3",
+  "date": "2026-12-17",
+  "time": "13:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d4-post1",
+    "h": "Gyms: ready for January?"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-reel1",
+  "date": "2026-12-17",
+  "time": "15:00",
+  "format": "reel",
+  "caption": "Salons: before Christmas, post your last free slots, not your price list.\n\n23 December is a short working day and 24–26 December are public holidays. Clients are asking when, not how much.\n\nOne story a day: who's free and when.\n\nDM “AUDIT” for a free audit with 3 fixes.\n\n#salonmarketing #hairsalon #tallinnsalon #christmasbeauty",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "samples/salon/salon-1.jpg",
+    "pos": "center 40%",
+    "h": "Salons: before Christmas, post your last free slots."
+   },
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Not your price list.",
+    "sub": "Clients are asking when, not how much."
+   },
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "23 December is a short day. Then three days off.",
+    "sub": "24, 25 and 26 December are public holidays."
+   },
+   {
+    "t": "overlay",
+    "photo": "samples/salon/salon-4.jpg",
+    "pos": "center 30%",
+    "h": "One story a day: who's free, and when."
+   },
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Want more December ideas?",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-story4",
+  "date": "2026-12-17",
+  "time": "17:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Gym owners: what do beginners ask you most?",
+    "sub": "Reply. We'll turn it into a post for you."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-post2",
+  "date": "2026-12-17",
+  "time": "18:00",
+  "format": "post",
+  "caption": "Restaurants near Toompea and the Old Town: Bachfest is coming in January.\n\nConcerts at Toomkirik and the House of the Blackheads, both a short walk away.\n\nPost a pre-concert dinner time people can book, and say how far you are from the venue.\n\nSave this for your January plan.\n\n#tallinnrestaurants #bachfest #oldtowntallinn #restaurantmarketing",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "Old Town restaurants: Bachfest comes in January.",
+    "sub": "Concerts at Toomkirik and the House of the Blackheads. Post a pre-concert dinner time people can book."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-story5",
+  "date": "2026-12-17",
+  "time": "19:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d4-post2",
+    "h": "Bachfest is coming"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-reel2",
+  "date": "2026-12-17",
+  "time": "20:00",
+  "format": "reel",
+  "caption": "3 mistakes we see in December posts:\n\n1. No holiday hours. People shouldn't have to DM you to find out.\n2. Only sales posts. Mix in a thank-you, a face, a tip.\n3. No next step. Say how to book, order or find you.\n\nDM “AUDIT” and we'll tell you which one to fix first.\n\n#instagramtips #smallbusiness #holidaymarketing #tallinn",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "3 mistakes in December posts"
+   },
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "1. No holiday hours.",
+    "sub": "People shouldn't have to DM you to find out."
+   },
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "2. Only sales posts.",
+    "sub": "Mix in a thank-you, a face, a tip."
+   },
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "3. No next step.",
+    "sub": "Say how to book, order or find you."
+   },
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Want to know which one you're making?",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d4-story6",
+  "date": "2026-12-17",
+  "time": "21:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Want 3 fixes for your Instagram?",
+    "sub": "Free, within 48 hours.",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-story1",
+  "date": "2026-12-18",
+  "time": "09:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "Tip: add your address to your profile.",
+    "sub": "Then people can tap for directions instead of asking."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-story2",
+  "date": "2026-12-18",
+  "time": "11:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "kw_5.jpg",
+    "pos": "center 40%",
+    "h": "Friday: checking every post before it goes out."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-post1",
+  "date": "2026-12-18",
+  "time": "12:00",
+  "format": "post",
+  "caption": "Clinics: put your holiday hours in a story highlight, not just one post.\n\nA post reaches only some of your followers and then scrolls away. Patients look for a highlight at the top of your profile.\n\nOne highlight, called “Hours”. Update it before every holiday.\n\nSave this and do it today.\n\n#clinicmarketing #dentalclinic #tallinn #instagramtips",
+  "slides": [
+   {
+    "t": "panel",
+    "photo": "samples/dental/dental-3.jpg",
+    "pos": "center",
+    "h": "Clinics: put your holiday hours in a highlight.",
+    "sub": "One post scrolls away. A highlight stays at the top of your profile."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-story3",
+  "date": "2026-12-18",
+  "time": "13:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d5-post1",
+    "h": "Clinics: holiday hours"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-reel1",
+  "date": "2026-12-18",
+  "time": "15:00",
+  "format": "reel",
+  "caption": "Shops near Town Hall Square: the Christmas market runs until 6 January.\n\nCrowds walk past every day. Give them a reason to step in.\n\nPost what's in your window this week, and say how close you are: “two minutes from the Christmas tree.”\n\nDM “AUDIT” for a free audit with 3 fixes.\n\n#tallinnchristmasmarket #oldtowntallinn #shopmarketing #shoplocal",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Shops near Town Hall Square:",
+    "sub": "The Christmas market runs until 6 January."
+   },
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "Crowds walk past every day.",
+    "sub": "Give them a reason to step in."
+   },
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "Post what's in your window this week."
+   },
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "Then say how close you are.",
+    "sub": "“Two minutes from the Christmas tree.”"
+   },
+   {
+    "t": "cta",
+    "bg": "sage",
+    "h": "Want more ideas for your shop?",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-story4",
+  "date": "2026-12-18",
+  "time": "17:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "This or that?",
+    "sub": "A reel with your face, or one with just your hands? Reply with one word."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-post2",
+  "date": "2026-12-18",
+  "time": "18:00",
+  "format": "carousel",
+  "caption": "Cafés: closed 24–26 December? Say it now, before someone walks to a locked door.\n\nOne date per slide: your closed days, the short day on 23 December, and your last order date for cakes or gift cards.\n\nThen put it in a highlight so it stays on your profile.\n\nDM “AUDIT” for a free check of your December posts.\n\n#cafemarketing #holidayhours #tallinncafe #christmasinestonia",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "c_13.jpg",
+    "pos": "center 40%",
+    "h": "Cafés: closed 24–26 December? Say it now.",
+    "sub": "Before someone walks to a locked door."
+   },
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "First, your closed days.",
+    "sub": "24, 25 and 26 December are public holidays in Estonia."
+   },
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "Then the short day.",
+    "sub": "23 December is a shorter working day. Say when you close."
+   },
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "Then your last order date.",
+    "sub": "For cakes, gift cards or pre-orders. On its own slide."
+   },
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Want us to check your December posts?",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-story5",
+  "date": "2026-12-18",
+  "time": "19:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d5-post2",
+    "h": "Closed 24–26 December?"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-reel2",
+  "date": "2026-12-18",
+  "time": "20:00",
+  "format": "reel",
+  "caption": "Gyms: kids are home from 21 December to 3 January.\n\nIf you run family or teen sessions, post the times now, before parents fill those two weeks with other plans.\n\nOne story with the days, the times and how to book.\n\nDM “AUDIT” for a free audit with 3 fixes.\n\n#gymmarketing #familyfitness #tallinngym #winterbreak",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Kids are home from 21 December to 3 January."
+   },
+   {
+    "t": "overlay",
+    "photo": "samples/gym/gym-5.jpg",
+    "pos": "center",
+    "h": "Gyms: run family or teen sessions?"
+   },
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "Post the times now.",
+    "sub": "Before parents fill those two weeks with other plans."
+   },
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "One story: days, times, how to book."
+   },
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Want a holiday post plan?",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d5-story6",
+  "date": "2026-12-18",
+  "time": "21:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Are your holiday hours on your profile?",
+    "sub": "We'll check it for free.",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-story1",
+  "date": "2026-12-19",
+  "time": "09:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "Saturday tip: thank your regulars in a story.",
+    "sub": "Name the coffee, not the person, if they'd rather stay private."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-story2",
+  "date": "2026-12-19",
+  "time": "11:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "panel",
+    "photo": "k_2.5.jpg",
+    "pos": "center 40%",
+    "h": "Saturday: looking back at what worked.",
+    "sub": "What we learn goes into next week's plan."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-post1",
+  "date": "2026-12-19",
+  "time": "12:00",
+  "format": "post",
+  "caption": "Our best post so far was the most specific one.\n\nThe founding offer said exactly what you get, what it costs and what to do: 3 spots, 33% off, one clear ask. It reached 222 people. Our general posts reached under 25.\n\nThe lesson for any business: say one clear thing.\n\nDM “AUDIT” and we'll tell you what your clear thing is.\n\n#behindthescenes #instagramtips #smallbusiness #tallinn",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Our best post so far was the most specific one.",
+    "sub": "3 spots, 33% off, one clear ask. It reached 222 people. Our general posts reached under 25."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-story3",
+  "date": "2026-12-19",
+  "time": "13:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d6-post1",
+    "h": "What worked for us"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-reel1",
+  "date": "2026-12-19",
+  "time": "15:00",
+  "format": "reel",
+  "caption": "What to post the week before Christmas:\n\nYour holiday hours, every day in a story. Your last free slots or last order date. And a thank-you to your regulars, with a face, not a logo.\n\nThree posts. That's enough.\n\nDM “AUDIT” for a free audit with 3 fixes.\n\n#christmasmarketing #smallbusiness #instagramtips #tallinn",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "What to post the week before Christmas"
+   },
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "Your holiday hours.",
+    "sub": "Every day, in a story."
+   },
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "Your last free slots or order date."
+   },
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "A thank-you to your regulars.",
+    "sub": "A face, not a logo."
+   },
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Want us to plan it for you?",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-story4",
+  "date": "2026-12-19",
+  "time": "17:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Myth: you need thousands of followers to get customers.",
+    "sub": "Fact: you need the right people nearby to see you."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-post2",
+  "date": "2026-12-19",
+  "time": "18:00",
+  "format": "post",
+  "caption": "Europe's best badminton teams play in Tallinn in January.\n\nThe European Team Badminton Championships come to Kalevi Sports Hall, the first time Tallinn hosts them. It lands in the same month as New Year's resolutions.\n\nGyms and sports clubs: post a beginner session while people are talking about it.\n\nSave this for your January plan.\n\n#tallinnsport #badminton #gymmarketing #sportsclub",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "Europe's best badminton teams play in Tallinn in January.",
+    "sub": "Gyms and sports clubs: post a beginner session while people are talking about it."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-story5",
+  "date": "2026-12-19",
+  "time": "19:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d6-post2",
+    "h": "Badminton comes to Tallinn"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-reel2",
+  "date": "2026-12-19",
+  "time": "20:00",
+  "format": "reel",
+  "caption": "Myth: nobody reads captions.\n\nFact: the first line shows under your post in the feed, so everyone sees it.\n\nMake it the hook. Say the useful thing first, then a few short lines, then one next step.\n\nDM “AUDIT” and we'll send 3 fixes for your profile.\n\n#mythvsfact #captionwriting #instagramtips #smallbusiness",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Myth: nobody reads captions."
+   },
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "Fact: everyone reads the first line.",
+    "sub": "It shows under your post in the feed."
+   },
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "So make it the hook.",
+    "sub": "Not “Happy Monday!” Say the useful thing first."
+   },
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "Then 2–5 short lines. Then one next step."
+   },
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Want us to rewrite one of your captions?",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d6-story6",
+  "date": "2026-12-19",
+  "time": "21:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "cta",
+    "bg": "sage",
+    "h": "Founding offer: 33% off your first 3 months.",
+    "sub": "For our first 3 clients, in return for an honest testimonial.",
+    "button": "DM “FOUNDING”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-story1",
+  "date": "2026-12-20",
+  "time": "09:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "Sunday tip: write down next week's two post ideas tonight.",
+    "sub": "Deciding is the hard part. Posting is easy."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-story2",
+  "date": "2026-12-20",
+  "time": "11:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "kw_13.jpg",
+    "pos": "center 40%",
+    "h": "Sunday: done for the week.",
+    "sub": "Back tomorrow with more ideas."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-post1",
+  "date": "2026-12-20",
+  "time": "12:00",
+  "format": "post",
+  "caption": "What would you post more of, if you had the time?\n\nBehind the scenes? Your team? Tips for customers? New products?\n\nTell us in the comments. We'll answer each one with a simple way to make it happen.\n\n#smallbusiness #tallinn #contentideas #localbusiness",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "What would you post more of, if you had the time?",
+    "sub": "Tell us in the comments."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-story3",
+  "date": "2026-12-20",
+  "time": "13:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d7-post1",
+    "h": "Tell us in the comments"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-reel1",
+  "date": "2026-12-20",
+  "time": "15:00",
+  "format": "reel",
+  "caption": "Clinics: 3 posts that help new patients feel calm.\n\n1. The waiting room: where they'll sit.\n2. The person they'll meet: a name and a face.\n3. The first visit, step by step: what happens and how long it takes.\n\nDM “AUDIT” for a free audit with 3 fixes.\n\n#clinicmarketing #dentalmarketing #tallinn #patientexperience",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "samples/dental/dental-1.jpg",
+    "pos": "center",
+    "h": "Clinics: 3 posts that help new patients feel calm."
+   },
+   {
+    "t": "overlay",
+    "photo": "samples/dental/dental-3.jpg",
+    "pos": "center",
+    "h": "1. The waiting room.",
+    "sub": "Where they'll sit, and what it looks like."
+   },
+   {
+    "t": "overlay",
+    "photo": "samples/dental/dental-2.jpg",
+    "pos": "center",
+    "h": "2. The person they'll meet.",
+    "sub": "A name and a face."
+   },
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "3. The first visit, step by step.",
+    "sub": "What happens, and how long it takes."
+   },
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Want help with your clinic's profile?",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-story4",
+  "date": "2026-12-20",
+  "time": "17:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Which business should we cover more?",
+    "sub": "Cafés, salons, clinics, gyms or shops? Reply with one word."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-post2",
+  "date": "2026-12-20",
+  "time": "18:00",
+  "format": "carousel",
+  "caption": "5 things to post between Christmas and New Year:\n\n1. Your hours for 27–31 December.\n2. A thank-you to your regulars.\n3. The question you got most this year, answered.\n4. A first look at January.\n5. Closing up for the year.\n\nSave this for next week.\n\n#holidaymarketing #contentideas #smallbusiness #tallinn #instagramtips",
+  "slides": [
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "5 things to post between Christmas and New Year",
+    "sub": "For any local business."
+   },
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "1. Your hours for 27–31 December."
+   },
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "2. A thank-you to your regulars."
+   },
+   {
+    "t": "type",
+    "bg": "sky",
+    "h": "3. The question you got most this year, answered."
+   },
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "4. A first look at January.",
+    "sub": "A new menu, timetable or free slots."
+   },
+   {
+    "t": "type",
+    "bg": "white",
+    "h": "5. Closing up for the year.",
+    "sub": "Lights off, chairs up. A small, real moment."
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-story5",
+  "date": "2026-12-20",
+  "time": "19:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "share",
+    "ref": "d7-post2",
+    "h": "Save for next week"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-reel2",
+  "date": "2026-12-20",
+  "time": "20:00",
+  "format": "reel",
+  "caption": "Week two of Ovelo, done.\n\nThis week: tips for cafés, salons, clinics, gyms and shops, and one lesson about timing we learned the hard way.\n\nNext week is Christmas week. Short, useful posts.\n\nDM “AUDIT” for a free audit with 3 fixes.\n\n#behindthescenes #contentagency #smallbusiness #tallinn",
+  "slides": [
+   {
+    "t": "overlay",
+    "photo": "k_1.jpg",
+    "pos": "center 40%",
+    "h": "Week two of Ovelo, done."
+   },
+   {
+    "t": "type",
+    "bg": "sand",
+    "h": "Tips for cafés, salons, clinics, gyms and shops."
+   },
+   {
+    "t": "type",
+    "bg": "black",
+    "h": "Lesson learned: one post at a time, at its own time."
+   },
+   {
+    "t": "type",
+    "bg": "sage",
+    "h": "Next week: Christmas week.",
+    "sub": "Short, useful posts."
+   },
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Want 3 fixes for your Instagram?",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ },
+ {
+  "id": "d7-story6",
+  "date": "2026-12-20",
+  "time": "21:00",
+  "format": "story",
+  "slides": [
+   {
+    "t": "cta",
+    "bg": "white",
+    "h": "Ready for Christmas week?",
+    "sub": "Free audit, 3 fixes in 48 hours.",
+    "button": "DM “AUDIT”"
+   }
+  ],
+  "status": "Planned"
+ }
+]
